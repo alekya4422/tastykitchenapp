@@ -75,8 +75,10 @@ class Cart extends Component {
       <p className="empty-cart-desc">
         Your cart is empty. Add something from the menu.
       </p>
-      <Link to="/" className="order-now-btn">
-        Order Now
+      <Link to="/" className="cart-nav-link">
+        <button type="button" className="order-now-btn">
+          Order Now
+        </button>
       </Link>
     </div>
   )
@@ -86,12 +88,12 @@ class Cart extends Component {
       <FaCheckCircle className="payment-success-icon" />
       <h1 className="payment-success-heading">Payment Successful</h1>
       <p className="payment-success-desc">
-        Thank you for ordering
-        <br />
-        Your payment is successfully completed.
+        Thank you for ordering Your payment is successfully completed.
       </p>
-      <Link to="/" className="go-home-btn">
-        Go To Home Page
+      <Link to="/" className="cart-nav-link">
+        <button type="button" className="go-home-btn">
+          Go To Home Page
+        </button>
       </Link>
     </div>
   )

@@ -51,6 +51,10 @@
   margin: 0 0 24px;
 }
 
+.cart-nav-link {
+  text-decoration: none;
+}
+
 .order-now-btn,
 .go-home-btn,
 .place-order-btn {
