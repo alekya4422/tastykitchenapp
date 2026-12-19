@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" fill="none">
+  <ellipse cx="180" cy="260" rx="125" ry="18" fill="#F1F5F9"/>
+  <circle cx="180" cy="145" r="95" fill="#FFF7ED" stroke="#FDBA74" stroke-width="6"/>
+  <path d="M115 110c-22-45-35-65-10-80 25-15 45 25 50 55" fill="#F7931E" opacity="0.9"/>
+  <path d="M245 110c22-45 35-65 10-80-25-15-45 25-50 55" fill="#F7931E" opacity="0.9"/>
+  <text x="180" y="165" text-anchor="middle" fill="#EA580C" font-family="DM Sans, Segoe UI, sans-serif" font-size="68" font-weight="800">404</text>
+  <rect x="135" y="195" width="90" height="12" rx="6" fill="#FED7AA"/>
+</svg>
+
