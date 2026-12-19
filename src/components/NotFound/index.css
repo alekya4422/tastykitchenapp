@@ -33,15 +33,20 @@
   margin: 0 0 28px;
 }
 
+.not-found-home-link {
+  text-decoration: none;
+}
+
 .not-found-home-btn {
   background-color: #f7931e;
   color: #ffffff;
+  border: none;
   border-radius: 8px;
   padding: 12px 24px;
   font-family: 'DM Sans', sans-serif;
   font-weight: 500;
   font-size: 14px;
-  text-decoration: none;
+  cursor: pointer;
 }
 
 .not-found-home-btn:hover {

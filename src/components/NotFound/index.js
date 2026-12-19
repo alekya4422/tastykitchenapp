@@ -11,8 +11,10 @@ const NotFound = () => (
       We are sorry, the page you requested could not be found. Please go back to
       the homepage.
     </p>
-    <Link to="/" className="not-found-home-btn">
-      Home Page
+    <Link to="/" className="not-found-home-link">
+      <button type="button" className="not-found-home-btn">
+        Home Page
+      </button>
     </Link>
   </div>
 )

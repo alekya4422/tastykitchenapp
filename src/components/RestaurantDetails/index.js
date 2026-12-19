@@ -184,7 +184,7 @@ class RestaurantDetails extends Component {
 
                 <div className="restaurant-stat-block">
                   <div className="restaurant-stat-value">
-                    <span>₹ {costForTwo}</span>
+                    <p className="restaurant-stat-cost">₹ {costForTwo}</p>
                   </div>
                   <p className="restaurant-stat-label">Cost for two</p>
                 </div>
@@ -210,7 +210,10 @@ class RestaurantDetails extends Component {
                   />
                   <div className="food-item-details">
                     <h2 className="food-item-name">{foodItem.name}</h2>
-                    <p className="food-item-cost">₹ {foodItem.cost}.00</p>
+                    <div className="food-item-cost-row">
+                      <span className="food-item-currency">₹</span>
+                      <p className="food-item-cost">{foodItem.cost}</p>
+                    </div>
                     <div className="food-item-rating">
                       <FaStar className="food-star-icon" />
                       <p className="food-item-rating-text">{foodItem.rating}</p>
