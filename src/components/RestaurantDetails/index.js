@@ -173,7 +173,7 @@ class RestaurantDetails extends Component {
                 <div className="restaurant-stat-block">
                   <div className="restaurant-stat-value">
                     <FaStar />
-                    <span>{rating}</span>
+                    <p className="restaurant-stat-rating">{rating}</p>
                   </div>
                   <p className="restaurant-stat-label">
                     {reviewsCount}+ Ratings
@@ -213,7 +213,7 @@ class RestaurantDetails extends Component {
                     <p className="food-item-cost">₹ {foodItem.cost}.00</p>
                     <div className="food-item-rating">
                       <FaStar className="food-star-icon" />
-                      <span>{foodItem.rating}</span>
+                      <p className="food-item-rating-text">{foodItem.rating}</p>
                     </div>
                     {quantity === 0 ? (
                       <button

@@ -19,9 +19,7 @@ const Footer = () => (
       <h1 className="footer-heading">Tasty Kitchens</h1>
     </div>
     <p className="footer-description">
-      The only thing we are serious about is food.
-      <br />
-      Contact us on
+      The only thing we are serious about is food. Contact us on
     </p>
     <div className="footer-social-icons">
       <FaPinterestSquare

@@ -402,14 +402,13 @@ class Home extends Component {
 
                 <div className="sort-by-container">
                   <BsFilterLeft className="sort-icon" />
-                  <label htmlFor="sortBy" className="sort-label">
-                    Sort by
-                  </label>
+                  <p className="sort-label">Sort By</p>
                   <select
                     id="sortBy"
                     value={selectedSortByValue}
                     onChange={this.onChangeSortBy}
                     className="sort-select"
+                    aria-label="Sort By"
                   >
                     {sortByOptions.map(each => (
                       <option key={each.id} value={each.value}>

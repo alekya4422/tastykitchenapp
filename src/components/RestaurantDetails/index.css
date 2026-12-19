@@ -85,6 +85,10 @@
   color: #ffffff;
 }
 
+.restaurant-stat-rating {
+  margin: 0;
+}
+
 .restaurant-stat-label {
   font-family: 'DM Sans', sans-serif;
   font-size: 12px;
@@ -163,6 +167,10 @@
   color: #0f172a;
 }
 
+.food-item-rating-text {
+  margin: 0;
+}
+
 .food-star-icon {
   color: #ffcc00;
   font-size: 12px;
@@ -230,4 +238,3 @@
     font-size: 18px;
   }
 }
-
